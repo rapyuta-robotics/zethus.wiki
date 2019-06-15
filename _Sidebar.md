@@ -3,25 +3,25 @@ What is Zethus
 Zethus vs RViz
 
 ### Usage
-Requirements
-Getting started
+Requirements  
+Getting started  
 Running locally
 
 ### Visualizations
-Image
-Laser Scan
-Map
-Marker
-Marker array
-Odometry
-Path
-Point cloud
-Pose
-Pose array
-Robot model
+Image  
+Laser Scan  
+Map  
+Marker  
+Marker array  
+Odometry  
+Path  
+Point cloud  
+Pose  
+Pose array  
+Robot model  
 Tf
 
 ### Miscellaneous
-Frequently asked questions
-Contribution guidelines
+Frequently asked questions  
+Contribution guidelines  
 Related projects
