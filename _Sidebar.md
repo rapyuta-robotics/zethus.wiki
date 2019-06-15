@@ -1,5 +1,5 @@
 ### About
-What is Zethus
+What is Zethus 
 Zethus vs RViz
 
 ### Usage
