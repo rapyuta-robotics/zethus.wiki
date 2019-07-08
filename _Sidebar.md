@@ -2,11 +2,6 @@
 What is Zethus  
 Zethus vs RViz
 
-### Usage
-Requirements  
-Getting started  
-Running locally
-
 ### Visualizations
 Image  
 Laser Scan  
