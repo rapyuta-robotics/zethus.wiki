@@ -16,6 +16,7 @@
 [Tf](https://github.com/rapyuta-robotics/zethus/wiki/Tf)
 
 ### Miscellaneous
+Configuration  
 Frequently asked questions  
 Contribution guidelines  
 Related projects
