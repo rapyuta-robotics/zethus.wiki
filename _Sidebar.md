@@ -1,6 +1,5 @@
 ### About
-What is Zethus  
-Zethus vs RViz
+What is Zethus
 
 ### Visualizations
 Image  
