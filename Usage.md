@@ -1,4 +1,3 @@
-## Usage
 A deployment of the latest stable version is available at [https://rapyuta-robotics.github.io/zethus/](https://rapyuta-robotics.github.io/zethus/). 
 
 ***
