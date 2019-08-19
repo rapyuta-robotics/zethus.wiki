@@ -1,6 +1,7 @@
 ### About
 [What is Zethus](https://github.com/rapyuta-robotics/zethus/wiki)  
-[Usage](https://github.com/rapyuta-robotics/zethus/wiki/Usage)
+[Usage](https://github.com/rapyuta-robotics/zethus/wiki/Usage)  
+[Configuration](https://github.com/rapyuta-robotics/zethus/wiki/Configuration)  
 
 ### Visualizations
 [Image](https://github.com/rapyuta-robotics/zethus/wiki/Image)  
@@ -17,7 +18,6 @@
 [Tf](https://github.com/rapyuta-robotics/zethus/wiki/Tf)
 
 ### Miscellaneous
-[Configuration](https://github.com/rapyuta-robotics/zethus/wiki/Configuration)  
 [Frequently Asked Questions](https://github.com/rapyuta-robotics/zethus/wiki/Frequently-Asked-Questions)  
 [Contribution Guidelines](https://github.com/rapyuta-robotics/zethus/wiki/Contribution-Guidelines)  
 [Related Projects](https://github.com/rapyuta-robotics/zethus/wiki/Related-Projects)
