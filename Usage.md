@@ -1,4 +1,4 @@
-A deployment of the latest stable version is available at [https://rapyuta-robotics.github.io/zethus/](https://rapyuta-robotics.github.io/zethus/). 
+A deployment of the latest stable version is available at [https://rapyuta-robotics.github.io/zethus/](https://rapyuta-robotics.github.io/zethus/)  Just connect to a websocket endpoint and click on `Add Visualization`
 
 ***
 
