@@ -1,5 +1,5 @@
 ### About
-[What is Zethus](https://github.com/rapyuta-robotics/zethus/wiki)
+[What is Zethus](https://github.com/rapyuta-robotics/zethus/wiki)  
 [Usage](https://github.com/rapyuta-robotics/zethus/wiki/Usage)
 
 ### Visualizations
