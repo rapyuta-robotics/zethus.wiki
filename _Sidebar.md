@@ -11,6 +11,7 @@
 [Marker Array](https://github.com/rapyuta-robotics/zethus/wiki/Marker-Array)  
 [Odometry](https://github.com/rapyuta-robotics/zethus/wiki/Odometry)  
 [Path](https://github.com/rapyuta-robotics/zethus/wiki/Path)  
+[Point](https://github.com/rapyuta-robotics/zethus/wiki/Point)  
 [Point Cloud 2](https://github.com/rapyuta-robotics/zethus/wiki/Point-Cloud-2)  
 [Pose](https://github.com/rapyuta-robotics/zethus/wiki/Pose)  
 [Pose Array](https://github.com/rapyuta-robotics/zethus/wiki/Pose-Array)  
