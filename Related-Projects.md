@@ -1,5 +1,3 @@
-## Related Projects
-
 ### [amphion](https://github.com/rapyuta-robotics/amphion)
 Visualization objects for ROS messages based on three.js. It's the core visualization library used in Zethus.
 
