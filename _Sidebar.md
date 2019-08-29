@@ -19,6 +19,5 @@
 [Tf](https://github.com/rapyuta-robotics/zethus/wiki/Tf)
 
 ### Miscellaneous
-[Frequently Asked Questions](https://github.com/rapyuta-robotics/zethus/wiki/Frequently-Asked-Questions)  
 [Contribution Guidelines](https://github.com/rapyuta-robotics/zethus/wiki/Contribution-Guidelines)  
 [Related Projects](https://github.com/rapyuta-robotics/zethus/wiki/Related-Projects)
