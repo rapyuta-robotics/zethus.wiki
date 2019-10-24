@@ -33,7 +33,7 @@ npm install --save zethus
 ```
 Zethus can then be added to the application with an initial configuration (using `zethus/src/zethus`) or as a declarative component with configuration as props (using `zethus/src/panels`)
 ```
-import Zethus from 'zethus/src/zethus'; // or import Zethus from 'zethus/src/panels';
+import Zethus from 'zethus'; // or import Zethus from 'zethus/dist/panels';
 ...
 render() {
   return (
